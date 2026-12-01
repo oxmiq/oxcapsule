@@ -1,4 +1,19 @@
 # Releases
+# OxCapsule v0.5.294 - release November 30 2026
+This release adds features to `capsule docaudit`, fixes `capsule benchmark` on Windows, improves Linux streaming, and reports GPU power and temperature from nodes.
+
+You may update your OxCapsule clients with the command `capsule update`.
+
+## 📈 Benchmark
+- Fixed bug where `capsule benchmark` failed on Windows with a bash syntax error
+## 🔑 Access
+- The CLI prints clearer messages when access is denied to a specific capsule configuration.
+## 🖥️ Linux Streaming
+- Streaming into a Linux machine with an AMD GPU uses the GPU's hardware video encoder
+- Streaming recovers faster after lost packets
+## 📊 Telemetry
+- Nodes with an NVIDIA or AMD GPU now report GPU power draw and temperature
+
 # OxCapsule v0.5.279 - release November 18 2026
 This release adds QOL updates to Linux streaming and sshrtc connection.
 
