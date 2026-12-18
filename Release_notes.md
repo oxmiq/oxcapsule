@@ -1,4 +1,28 @@
 # Releases
+
+# OxCapsule v0.5.314 - release December 10 2026
+This release makes reconnecting and AMD machines more dependable.
+
+You may update your OxCapsule clients with the command `capsule update`.
+
+## 🔌 Connections
+- When your connection to a machine drops, connecting again now always opens a fresh connection instead of trying to reuse the broken one
+## 🎮 AMD Machines
+- Machines with AMD graphics cards keep reporting their GPU usage, memory, power and temperature even when the card can't give every reading
+
+# OxCapsule v0.5.300 - release December 3 2026
+This release adds `capsule transaction` and adds consistency to RedHat streaming.
+
+You may update your OxCapsule clients with the command `capsule update`.
+
+## 🧾 Transactions
+- New `capsule transaction launch` runs a set of scripts in order as a background job. If one fails, the rest are skipped. The cleanup script is always run at the end regardless of exit status
+- Pick capsule machine to run on with `--machine-name` if card not needed
+- Scripts that check the board can be retried automatically
+- New `capsule schedule` states `timedout` and `cleanupfailed` to follow transaction progress
+## 🖥️ Linux Streaming
+- Streaming from RHEL machines now brings its own video libraries
+
 # OxCapsule v0.5.294 - release November 30 2026
 This release adds features to `capsule docaudit`, fixes `capsule benchmark` on Windows, improves Linux streaming, and reports GPU power and temperature from nodes.
 
